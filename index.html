@@ -3,18 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Show up. Show off. — BMS-01 sign-up · BMS-02 Freshers</title>
-<meta name="description" content="Perform, volunteer, or both. The BMS-01 sign-up to fill the stage at BMS-02's Freshers, IIM Kozhikode. Venue TBC. Takes two minutes.">
+<title>Show up. Show off. — BMS-02 Freshers 2026 (archive)</title>
+<meta name="description" content="An archive of the sign-up site BMS-01 used for the BMS-02 Freshers 2026 at IIM Kozhikode, Kochi campus. No longer in use.">
 <meta name="theme-color" content="#120720">
 
-<!-- Link preview for WhatsApp / Instagram.
-     AFTER PUBLISHING: replace both URLs below with your live address,
-     e.g. https://yourname.github.io/bms02-freshers/
-     WhatsApp will not show the preview image from a relative path. -->
+<!-- Link preview. These URLs must stay absolute or WhatsApp shows no image. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BMS-02 Freshers">
-<meta property="og:title" content="Show up. Show off. — BMS-01 sign-up · BMS-02 Freshers">
-<meta property="og:description" content="Perform, volunteer, or both. Sign up in two minutes.">
+<meta property="og:title" content="Show up. Show off. — BMS-02 Freshers 2026 (archive)">
+<meta property="og:description" content="The sign-up site for Freshers 2026, kept as an archive.">
 <meta property="og:url" content="https://jeetjhawar.github.io/bms02-freshers/">
 <meta property="og:image" content="https://jeetjhawar.github.io/bms02-freshers/images/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -159,79 +156,6 @@ h1 .p{background:var(--amber)} h1 .p2{background:var(--hot)}
   color:var(--muted);font-size:.98rem;max-width:56ch}
 .note strong{color:var(--paper);font-weight:600}
 
-/* ===== FORM ===== */
-form{max-width:720px}
-fieldset{border:0;margin:0 0 14px;padding:clamp(22px,4vw,30px);
-  border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
-.step-title{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--amber);margin:0 0 20px;display:block}
-.step-title .n{color:var(--muted-2)}
-
-.field{margin-bottom:20px}
-fieldset > .field:last-child,.reveal > .field:last-child{margin-bottom:0}
-.field > label,.field-label{display:block;font-family:var(--mono);font-size:12px;
-  letter-spacing:.055em;color:var(--paper);margin-bottom:9px}
-.req{color:var(--hot)}
-.hint{display:block;font-family:var(--body);font-size:.845rem;color:var(--muted-2);
-  margin:8px 0 0;line-height:1.5;letter-spacing:0}
-.field-label + .hint{margin:-4px 0 10px}
-
-input[type=text],input[type=email],input[type=tel],textarea,select{
-  width:100%;font-family:var(--body);font-size:16px;color:var(--paper);
-  background:rgba(0,0,0,.26);border:1px solid var(--line-2);border-radius:10px;padding:13px 15px;
-  transition:border-color .15s ease,background .15s ease}
-textarea{min-height:86px;resize:vertical;line-height:1.55}
-input::placeholder,textarea::placeholder{color:#8272A0}
-input:hover,textarea:hover,select:hover{border-color:rgba(247,240,230,.36)}
-input:focus,textarea:focus,select:focus{outline:none;border-color:var(--amber);
-  background:rgba(0,0,0,.42);box-shadow:0 0 0 3px rgba(255,194,75,.16)}
-select{appearance:none;padding-right:40px;background-repeat:no-repeat;background-position:right 15px center;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23B7A6CB' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
-select option{background:var(--panel);color:var(--paper)}
-.grid2{display:grid;gap:16px;grid-template-columns:1fr;margin-bottom:20px}
-.grid2 > .field{margin-bottom:0}
-fieldset > .grid2:last-child,.reveal > .grid2:last-child{margin-bottom:0}
-@media(min-width:600px){.grid2{grid-template-columns:1fr 1fr}}
-
-/* yes / no */
-.yesno{display:flex;gap:10px;flex-wrap:wrap}
-.yn{appearance:none;border:0;cursor:pointer;font-family:var(--disp);text-transform:uppercase;
-  font-weight:800;font-size:1.3rem;line-height:1;color:var(--muted);
-  background:rgba(0,0,0,.24);box-shadow:inset 0 0 0 1px var(--line-2);
-  padding:16px 34px;border-radius:12px;transition:all .16s ease;min-width:118px}
-.yn:hover{color:var(--paper);box-shadow:inset 0 0 0 1px rgba(247,240,230,.42);transform:translateY(-2px)}
-.yn[aria-pressed=true]{background:var(--hot-dim);color:var(--paper);box-shadow:inset 0 0 0 2px var(--hot)}
-.yesno.amber .yn[aria-pressed=true]{background:var(--amber-dim);box-shadow:inset 0 0 0 2px var(--amber)}
-
-/* chips */
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{appearance:none;border:0;cursor:pointer;font-family:var(--body);font-size:14.5px;font-weight:500;
-  color:var(--muted);background:rgba(0,0,0,.24);box-shadow:inset 0 0 0 1px var(--line-2);
-  padding:10px 16px;border-radius:999px;transition:all .15s ease;text-align:left}
-.chip:hover{color:var(--paper);box-shadow:inset 0 0 0 1px rgba(247,240,230,.4)}
-.chip[aria-pressed=true]{background:var(--hot-dim);color:var(--paper);font-weight:600;
-  box-shadow:inset 0 0 0 1.5px var(--hot)}
-.chips.amber .chip[aria-pressed=true]{background:var(--amber-dim);box-shadow:inset 0 0 0 1.5px var(--amber)}
-
-.reveal{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
-
-.err{color:#FF8FB4;font-size:.86rem;margin-top:7px;font-family:var(--mono)}
-.invalid input,.invalid textarea,.invalid select{border-color:var(--hot)}
-
-.submit-row{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:24px}
-.submit-note{font-size:.85rem;color:var(--muted-2);max-width:34ch;line-height:1.5}
-
-.form-error{border:1px solid var(--hot);background:var(--hot-dim);border-radius:12px;
-  padding:18px 20px;margin-top:18px}
-.form-error b{display:block;margin-bottom:6px}
-.form-error p{margin:0 0 12px;font-size:.9rem;color:#EBDCF5}
-.form-error .row{display:flex;gap:10px;flex-wrap:wrap}
-.mini{appearance:none;border:0;cursor:pointer;background:rgba(0,0,0,.3);color:var(--paper);
-  box-shadow:inset 0 0 0 1px var(--line-2);border-radius:999px;padding:9px 16px;
-  font-family:var(--body);font-size:14px;font-weight:600;text-decoration:none;
-  display:inline-flex;align-items:center}
-.mini:hover{box-shadow:inset 0 0 0 1px var(--paper)}
-
 /* ===== TICKET ===== */
 .ticket-wrap{max-width:540px}
 .ticket{position:relative;background:linear-gradient(158deg,#2D1549 0%,#1B0C2E 62%);
@@ -259,68 +183,14 @@ fieldset > .grid2:last-child,.reveal > .grid2:last-child{margin-bottom:0}
   width:28px;height:28px;border-radius:50%;background:var(--ink)}
 .ticket-bottom::before{left:-14px} .ticket-bottom::after{right:-14px}
 
-.after{margin-top:26px}
-.after h4{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--muted-2);font-weight:400;margin:0 0 12px}
-.after p{margin:0 0 22px;color:var(--muted);font-size:.95rem;max-width:52ch}
-.after strong{color:var(--paper);font-weight:600}
-.after .row{display:flex;gap:12px;flex-wrap:wrap}
-.dl-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-
 /* ===== FOOTER ===== */
-footer{border-top:1px solid var(--line);padding-block:40px 110px}
+footer{border-top:1px solid var(--line);padding-block:40px}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
 .foot p{margin:0;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
   text-transform:uppercase;color:var(--muted-2);line-height:1.9}
 .foot b{color:var(--paper);font-weight:500}
 .foot a{color:var(--amber);text-decoration:none}
 .foot a:hover{text-decoration:underline}
-
-/* sticky CTA */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(18,7,32,.94);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-2);
-  padding:11px var(--gut) calc(11px + env(safe-area-inset-bottom));
-  display:flex;align-items:center;justify-content:space-between;gap:14px;
-  transform:translateY(110%);transition:transform .28s cubic-bezier(.4,0,.2,1)}
-.sticky.show{transform:translateY(0)}
-.sticky p{margin:0;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--muted-2);line-height:1.4}
-.sticky p b{display:block;color:var(--paper);font-weight:500}
-.sticky .btn{padding:12px 22px;font-size:15px;flex:none}
-
-/* occupies its slot from the start (visibility, not display) so the number
-   arriving from the sheet doesn't shove the hero around */
-.counter{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:12px;
-  letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:rgba(0,0,0,.28);
-  box-shadow:inset 0 0 0 1px var(--line-2);padding:8px 15px;border-radius:999px;
-  visibility:hidden;opacity:0;transition:opacity .4s ease}
-.counter.on{visibility:visible;opacity:1}
-.counter i{width:7px;height:7px;border-radius:50%;background:#4ADE80;flex:none;animation:pulse 2.4s ease-in-out infinite}
-.counter b{color:var(--paper);font-weight:500}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-
-.nojs{background:var(--amber-dim);border:1px solid var(--amber);border-radius:12px;padding:20px 22px}
-.nojs p{margin:0;font-size:.95rem;color:var(--paper)}
-
-/* sign-ups closed notice */
-.closed{max-width:720px}
-.closed p{color:var(--muted);margin:0 0 16px;max-width:58ch}
-.closed b{color:var(--paper)}
-.closed .btn{margin-top:6px}
-
-/* ===== PRINT: the "Save as PDF" ticket ===== */
-@media print{
-  body.print-ticket header,body.print-ticket section:not(#signup),body.print-ticket footer,
-  body.print-ticket .sticky,body.print-ticket #signup .rise,body.print-ticket #signupForm,
-  body.print-ticket .dl-row,body.print-ticket .after{display:none !important}
-  body.print-ticket{background:#fff}
-  body.print-ticket .ticket{width:420px;margin:24px auto;
-    -webkit-print-color-adjust:exact;print-color-adjust:exact}
-  /* the notches are ink-coloured discs that punch into the dark page; on white
-     paper their outer halves would print as dark blobs stuck to the card */
-  body.print-ticket .ticket-bottom::before,
-  body.print-ticket .ticket-bottom::after{display:none}
-}
 
 /* ===== MOTION ===== */
 .rise{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
@@ -339,6 +209,7 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
   .hero-inner > *{opacity:1;animation:none}
 }
 </style>
+<noscript><style>.rise{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
@@ -349,11 +220,11 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
 
   <div class="hero-top">
     <span class="mark"><img class="crest" src="images/images.png" alt="IIM Kozhikode" width="205" height="208"> BMS-02 FRESHERS · IIMK KOCHI</span>
-    <span class="right" data-cfg="deadlineShort">Sign-ups close soon</span>
+    <span class="right">Archive</span>
   </div>
 
   <div class="wrap hero-inner">
-    <p class="eyebrow"><b data-cfg="hostBatch">BMS-01</b> presents · Freshers <span data-cfg="year">2026</span></p>
+    <p class="eyebrow"><b>BMS-01</b> presents · Freshers <span>2026</span></p>
 
     <h1>
       <span>Show up<i class="p" aria-hidden="true"></i></span>
@@ -366,31 +237,22 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
     </div>
 
     <div class="hero-cta">
-      <a class="btn" href="#signup" id="heroCta">Sign me up</a>
-      <a class="btn ghost" href="#perform">What can I do?</a>
-      <span class="counter" id="counter"><i aria-hidden="true"></i><b id="countNum">0</b> signed up</span>
+      <a class="btn" href="#pass">See the pass</a>
+      <a class="btn ghost" href="#perform">Look around</a>
     </div>
 
     <p class="hero-meta">
-      <span><b data-cfg="eventDate">Sun 20 September</b></span>
-      <span>Time <b data-cfg="eventTime">TBC</b></span>
-      <span>Venue <b data-cfg="venue">TBC</b></span>
+      <span><b>Sun 20 September 2026</b></span>
+      <span>This site is an archive. <b>Sign-ups are closed.</b></span>
     </p>
   </div>
 </header>
-
-<noscript>
-  <div class="wrap" style="padding-top:28px">
-    <div class="nojs"><p><strong>This page needs JavaScript to show the sign-up form.</strong>
-    Turn it on and reload, or message the organisers on WhatsApp and we'll add you by hand.</p></div>
-  </div>
-</noscript>
 
 <!-- ===== WHY ===== -->
 <section class="alt pad tex" style="--shot:url('images/002.jpeg')">
   <div class="wrap two">
     <div class="rise">
-      <p class="eyebrow">Why you're here</p>
+      <p class="eyebrow">What this was</p>
       <h2 class="h2">Their party<i>.</i><br>Our stage<i>.</i></h2>
       <div class="cuts" aria-hidden="true">
         <img src="images/005.jpeg" alt="" loading="lazy" decoding="async" width="447" height="447">
@@ -398,9 +260,9 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
       </div>
     </div>
     <div class="rise">
-      <p><strong data-cfg="hostBatch">BMS-01</strong> is putting on Freshers for <strong>BMS-02</strong> — food, music, stage, the works. That's us. This is how we welcome them in.</p>
-      <p>And the show doesn't fill itself. Every act on that stage comes from our batch — the freshers are the audience, so there's nobody to hide behind but each other.</p>
-      <p>Two ways in: <strong>perform</strong>, or <strong>volunteer</strong>. Do one, do both. Two minutes and you're done.</p>
+      <p>This was the sign-up site for the <strong>BMS-02</strong> Freshers, hosted by <strong>BMS-01</strong>, the senior batch.</p>
+      <p>The freshers were the audience, so the stage was BMS-01's to fill. This page is where they put their names down.</p>
+      <p>There were two ways in: <strong>perform</strong>, or <strong>volunteer</strong>. It's no longer in use and stays up as a record.</p>
     </div>
   </div>
 </section>
@@ -412,9 +274,16 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
     <div class="rise">
       <p class="eyebrow">Option one</p>
       <h2 class="h2">Perform<i>.</i></h2>
-      <p class="lede">No auditions, nobody gets cut. Pick anything below — and if yours isn't on the list, there's an <strong>Other</strong> in the form.</p>
+      <p class="lede">No auditions, nobody gets cut. These were the acts people could sign up for.</p>
     </div>
-    <div class="menu rise" id="menu"></div>
+    <div class="menu rise">
+      <div class="menu-item"><span class="menu-name">Group dance</span></div>
+      <div class="menu-item"><span class="menu-name">Solo dance</span></div>
+      <div class="menu-item"><span class="menu-name">Singing</span></div>
+      <div class="menu-item"><span class="menu-name">Band / music</span></div>
+      <div class="menu-item"><span class="menu-name">Instrumental</span></div>
+      <div class="menu-item"><span class="menu-name">Stand-up</span></div>
+    </div>
   </div>
 </section>
 
@@ -424,170 +293,45 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
     <div class="rise">
       <p class="eyebrow">Option two</p>
       <h2 class="h2 amber">Volunteer<i>.</i></h2>
-      <p class="lede">These are the jobs that need doing on the night.</p>
-      <ul class="tags" id="roles"></ul>
-      <p class="note"><strong>You don't have to pick one.</strong> Just say you're in — we'll assign you a job and let you know a few days before.</p>
+      <p class="lede">These were the jobs that needed doing on the night.</p>
+      <ul class="tags">
+        <li>Decor &amp; set-up</li>
+        <li>Games</li>
+        <li>Entry desk</li>
+        <li>Food &amp; water</li>
+        <li>Stage &amp; backstage</li>
+        <li>Sound &amp; lights</li>
+        <li>Photos</li>
+        <li>Reels &amp; video</li>
+        <li>Publicity</li>
+        <li>Crowd management</li>
+        <li>Prizes</li>
+        <li>Clean-up</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== FORM ===== -->
-<section class="pad" id="signup" style="border-top:1px solid var(--line)">
+<!-- ===== SAMPLE PASS ===== -->
+<section class="pad" id="pass" style="border-top:1px solid var(--line)">
   <div class="wrap">
-    <div class="rise" id="signupIntro" style="margin-bottom:32px">
-      <p class="eyebrow">Two minutes</p>
-      <h2 class="h2">Put your name down<i>.</i></h2>
-      <p class="lede">Only the organising team sees this. Changed your mind later? Submit again with the same email and it replaces your old answer.</p>
+    <div class="rise" style="margin-bottom:32px">
+      <p class="eyebrow">The pass</p>
+      <h2 class="h2">You're on the list<i>.</i></h2>
+      <p class="lede">Everyone who signed up got one of these. This one is a sample.</p>
     </div>
-
-    <!-- Shown instead of the form when sign-ups are closed from the admin page.
-         Uses the hidden ATTRIBUTE, not the .hidden class: the browser's own
-         stylesheet hides it, so it can never show alongside the open form even
-         if our CSS fails to load. -->
-    <div class="closed" id="closedBox" hidden>
-      <p class="eyebrow">Sign-ups closed</p>
-      <h2 class="h2">That's a wrap<i>.</i></h2>
-      <p>Sign-ups closed on <b data-cfg="deadline">Thursday 10 September</b>. The list is with the organisers and the run of show is being locked in.</p>
-      <p>Missed the window but still want in? There's usually room for one more pair of hands — ask nicely:</p>
-      <a class="btn amber" id="closedWa" href="#" target="_blank" rel="noopener">Message the organisers</a>
-    </div>
-
-    <form id="signupForm" novalidate>
-
-      <!-- 01 -->
-      <fieldset aria-labelledby="lbl1">
-        <p class="step-title" id="lbl1"><span class="n">01 /</span> You</p>
-        <div class="grid2">
-          <div class="field">
-            <label for="name">Name <span class="req">*</span></label>
-            <input type="text" id="name" autocomplete="name" placeholder="Your full name">
-            <div class="err hidden"></div>
-          </div>
-          <div class="field">
-            <label for="roll">Roll number <span class="req">*</span></label>
-            <input type="text" id="roll" placeholder="BMS/01/123" autocapitalize="characters">
-            <div class="err hidden"></div>
-          </div>
-        </div>
-        <div class="grid2">
-          <div class="field">
-            <label for="phone">WhatsApp number <span class="req">*</span></label>
-            <input type="tel" id="phone" inputmode="numeric" autocomplete="tel" placeholder="10 digits">
-            <div class="err hidden"></div>
-          </div>
-          <div class="field">
-            <label for="email">Email <span class="req">*</span></label>
-            <input type="email" id="email" autocomplete="email" placeholder="you@iimk.ac.in">
-            <div class="err hidden"></div>
-          </div>
-        </div>
-        <div style="position:absolute;left:-9999px" aria-hidden="true">
-          <label for="website">Leave empty</label>
-          <input type="text" id="website" tabindex="-1" autocomplete="off">
-        </div>
-      </fieldset>
-
-      <!-- 02 -->
-      <fieldset aria-labelledby="lbl2">
-        <p class="step-title" id="lbl2"><span class="n">02 /</span> Performing</p>
-        <div class="field">
-          <span class="field-label">Do you want to perform on stage? <span class="req">*</span></span>
-          <div class="yesno" id="perfYN" role="group" aria-label="Do you want to perform">
-            <button type="button" class="yn" data-v="yes" aria-pressed="false">Yes</button>
-            <button type="button" class="yn" data-v="no"  aria-pressed="false">No</button>
-          </div>
-          <div class="err hidden"></div>
-        </div>
-
-        <div class="reveal hidden" id="perfDetails">
-          <div class="field">
-            <span class="field-label">What will you do? <span class="req">*</span></span>
-            <span class="hint">Pick one or more.</span>
-            <div class="chips" id="actChips" role="group" aria-label="Act type"></div>
-            <div class="err hidden"></div>
-          </div>
-
-          <div class="grid2">
-            <div class="field">
-              <label for="teamSize">How many of you?</label>
-              <input type="text" id="teamSize" inputmode="numeric" placeholder="1 if solo">
-            </div>
-            <div class="field">
-              <label for="duration">Roughly how long?</label>
-              <select id="duration">
-                <option value="">Not sure yet</option>
-                <option>Under 3 minutes</option>
-                <option>3–5 minutes</option>
-                <option>5–8 minutes</option>
-                <option>8+ minutes</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="actNotes">Anything we should know?</label>
-            <textarea id="actNotes" placeholder="Music you'll need, props, a mic, who else is in your group, or what your act actually is if you picked Other."></textarea>
-            <div class="err hidden"></div>
-          </div>
-        </div>
-      </fieldset>
-
-      <!-- 03 -->
-      <fieldset aria-labelledby="lbl3">
-        <p class="step-title" id="lbl3"><span class="n">03 /</span> Volunteering</p>
-        <div class="field">
-          <span class="field-label">Do you want to volunteer? <span class="req">*</span></span>
-          <div class="yesno amber" id="volYN" role="group" aria-label="Do you want to volunteer">
-            <button type="button" class="yn" data-v="yes" aria-pressed="false">Yes</button>
-            <button type="button" class="yn" data-v="no"  aria-pressed="false">No</button>
-          </div>
-          <div class="err hidden"></div>
-        </div>
-      </fieldset>
-
-      <div class="submit-row">
-        <button type="submit" class="btn" id="submitBtn">Count me in</button>
-        <span class="submit-note">Seen only by the organising team.</span>
-      </div>
-
-      <div class="form-error hidden" id="formError">
-        <b>That didn't go through.</b>
-        <p id="formErrorMsg">The connection dropped before we could save it. Nothing is lost — hit retry, or send it across directly.</p>
-        <div class="row">
-          <button type="button" class="mini" id="retryBtn">Retry</button>
-          <button type="button" class="mini" id="copyBtn">Copy my answers</button>
-          <a class="mini" id="waFallback" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
-        </div>
-      </div>
-    </form>
-
-    <!-- TICKET -->
-    <div class="ticket-wrap hidden" id="ticketWrap">
+    <div class="ticket-wrap rise">
       <div class="ticket">
         <div class="ticket-top">
-          <p class="ticket-eyebrow">You're on the list</p>
-          <h3 data-cfg="hostBatch">BMS-01</h3>
-          <p class="sub">Freshers <span data-cfg="year">2026</span></p>
-          <p class="name" id="tName">—</p>
-          <div class="ticket-roles" id="tRoles"></div>
+          <p class="ticket-eyebrow">Sample pass</p>
+          <h3>BMS-01</h3>
+          <p class="sub">Freshers 2026</p>
+          <p class="name">Your name here</p>
+          <div class="ticket-roles"><span>Group dance</span><span>Volunteer</span></div>
         </div>
         <div class="ticket-bottom">
-          <span>Date<b data-cfg="eventDate">Sun 20 Sept</b></span>
-          <span>Venue<b data-cfg="venue">TBC</b></span>
-        </div>
-      </div>
-
-      <div class="row dl-row">
-        <button type="button" class="mini" id="pngBtn">Download PNG</button>
-        <button type="button" class="mini" id="pdfBtn">Save as PDF</button>
-      </div>
-
-      <div class="after">
-        <h4>What happens next</h4>
-        <p>The organisers will contact you on WhatsApp with your slot or your job — nothing else to do. A confirmation email is on its way too.</p>
-        <div class="row">
-          <a class="btn amber" id="tWa" href="#" target="_blank" rel="noopener">Message the organisers</a>
-          <button type="button" class="btn ghost" id="againBtn">Sign up someone else</button>
+          <span>Date<b>Sun 20 September</b></span>
+          <span>Status<b>Archived</b></span>
         </div>
       </div>
     </div>
@@ -596,519 +340,24 @@ footer{border-top:1px solid var(--line);padding-block:40px 110px}
 
 <footer>
   <div class="wrap foot">
-    <p><b data-cfg="hostBatch">BMS-01</b> × <b>BMS-02</b><br>
+    <p><b>BMS-01</b> × <b>BMS-02</b><br>
        Bachelor of Management Studies<br>
        IIM Kozhikode</p>
-    <p><span id="footLead">Sign-ups close</span> <b data-cfg="deadline">Thursday 10 September</b><br>
-       Questions → <a id="footWa" href="#" target="_blank" rel="noopener"><b data-cfg="contactName">the organisers</b></a></p>
+    <p>Freshers 2026<br>
+       <b>Archived</b></p>
   </div>
 </footer>
 
-<div class="sticky" id="sticky">
-  <p><span data-cfg="deadlineShort">Sign-ups close soon</span><b data-cfg="eventDate">Sun 20 September</b></p>
-  <a class="btn" href="#signup">Sign up</a>
-</div>
-
 <script>
-/* =====================================================================
-   1. CONFIG — edit this block. Everything on the page reads from it.
-   ===================================================================== */
-const CONFIG = {
-  endpoint: "https://script.google.com/macros/s/AKfycbyqCfRXTdjuUhr6cb1lTiIV6_8CIh5FPJw46gHj24WX9pgP7HpjVC4GMu_z_BIDFK3Zcg/exec",   // ends in /exec
-
-  hostBatch:     "BMS-01",
-  year:          "2026",
-  eventDate:     "Sun 20 September",
-  eventTime:     "TBC",
-  venue:         "TBC",
-  deadline:      "Thursday 10 September",
-  deadlineShort: "Sign-ups close 10 Sept",
-
-  contactName:     "Students' Council",
-  contactWhatsApp: "919329641726",   // country code + number, digits only, no +
-
-  showCounter: true,
-
-  // who is allowed to sign up
-  emailDomain: "iimk.ac.in",              // email must end in @this
-  rollPrefix:  "BMS/01/",                 // roll numbers must start with this
-  rollDigits:  3                          // ...then this many digits
-};
-
-/* =====================================================================
-   2. CONTENT — edit these two lists to change the page AND the form.
-   ===================================================================== */
-const ACTS = [
-  "Group dance",
-  "Solo dance",
-  "Singing",
-  "Band / music",
-  "Instrumental",
-  "Stand-up"
-];
-
-const ROLES = [
-  "Decor & set-up","Games","Entry desk","Food & water","Stage & backstage",
-  "Sound & lights","Photos","Reels & video","Publicity","Crowd management",
-  "Prizes","Clean-up"
-];
-
-/* =====================================================================
-   3. BUILD
-   ===================================================================== */
-const $  = (s,r=document)=>r.querySelector(s);
-const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
-const esc = s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-
-$$("[data-cfg]").forEach(el=>{ const v=CONFIG[el.dataset.cfg]; if(v) el.textContent=v; });
-$("#roll").placeholder = rollExample();
-$("#email").placeholder = "you@" + CONFIG.emailDomain;
-
-const waHref = "https://wa.me/" + CONFIG.contactWhatsApp;
-["footWa","tWa","waFallback","closedWa"].forEach(id=>{ const el=$("#"+id); if(el) el.href = waHref; });
-
-$("#menu").innerHTML = ACTS.map(n=>
-  `<div class="menu-item"><span class="menu-name">${esc(n)}</span></div>`
-).join("");
-
-$("#roles").innerHTML = ROLES.map(r=>`<li>${esc(r)}</li>`).join("");
-
-const chipHTML = v=>`<button type="button" class="chip" data-val="${esc(v)}" aria-pressed="false">${esc(v)}</button>`;
-$("#actChips").innerHTML   = ACTS.concat("Other").map(n=>chipHTML(n)).join("");
-
-/* =====================================================================
-   4. INTERACTIONS
-   ===================================================================== */
-const picked = sel => $$(".chip[aria-pressed=true]", $(sel)).map(c=>c.dataset.val);
-
-document.addEventListener("click", e=>{
-  const chip = e.target.closest(".chip");
-  if(!chip) return;
-  chip.setAttribute("aria-pressed", chip.getAttribute("aria-pressed")==="true" ? "false" : "true");
-  clearError(chip.closest(".field"));
-});
-
-let performing = null, volunteering = null;
-
-function wireYesNo(groupSel, revealSel, set){
-  $$(".yn", $(groupSel)).forEach(btn=>{
-    btn.addEventListener("click", ()=>{
-      const v = btn.dataset.v === "yes";
-      set(v);
-      $$(".yn", $(groupSel)).forEach(b=>b.setAttribute("aria-pressed", String(b===btn)));
-      if(revealSel) $(revealSel).classList.toggle("hidden", !v);
-      clearError(btn.closest(".field"));
-      updateButton();
-    });
-  });
-}
-wireYesNo("#perfYN", "#perfDetails", v=>performing = v);
-wireYesNo("#volYN",  null,           v=>volunteering = v);
-
-function updateButton(){
-  $("#submitBtn").textContent =
-    performing && volunteering ? "Count me in for both" :
-    performing                 ? "Add me to the line-up" :
-    volunteering               ? "Sign me up to help" : "Count me in";
-}
-
-/* ===== validation ===== */
-function setError(field,msg){
-  if(!field) return;
-  field.classList.add("invalid");
-  const b = $(".err", field);
-  if(b){ b.textContent = msg; b.classList.remove("hidden"); }
-}
-function clearError(field){
-  if(!field) return;
-  field.classList.remove("invalid");
-  const b = $(".err", field);
-  if(b) b.classList.add("hidden");
-}
-$$("input,textarea,select").forEach(el=>el.addEventListener("input",()=>clearError(el.closest(".field"))));
-
-function rollOk(r){
-  const pre = CONFIG.rollPrefix;
-  if(r.length !== pre.length + CONFIG.rollDigits) return false;
-  if(r.slice(0, pre.length).toUpperCase() !== pre.toUpperCase()) return false;
-  return /^\d+$/.test(r.slice(pre.length));
-}
-function rollExample(){
-  return CONFIG.rollPrefix + "123456789".slice(0, CONFIG.rollDigits);
-}
-
-function validate(){
-  let first = null;
-  const fail = (el,msg)=>{ const f = el.closest(".field")||el; setError(f,msg); if(!first) first=f; };
-
-  // wipe the slate first: an error can be fixed by touching a *different* control
-  // (answering Yes to Performing clears "pick yes to at least one" under
-  // Volunteering), and nothing else would ever take that message back down.
-  $$(".field").forEach(clearError);
-
-  if(!$("#name").value.trim()) fail($("#name"), "We need a name for the list.");
-  const roll = $("#roll").value.trim();
-  if(!roll) fail($("#roll"), "Roll number, please.");
-  else if(!rollOk(roll)) fail($("#roll"), "Use the format " + rollExample() + ".");
-  if(!/^\d{10}$/.test($("#phone").value.replace(/\D/g,"").replace(/^91(?=\d{10}$)/,"")))
-    fail($("#phone"), "Ten digits, no country code.");
-  const email  = $("#email").value.trim().toLowerCase();
-  const suffix = "@" + CONFIG.emailDomain.toLowerCase();
-  if(!/^[^\s@]+@[^\s@]+$/.test(email) || !email.endsWith(suffix))
-    fail($("#email"), "Use your institute email — it has to end in " + suffix + ".");
-
-  if(performing === null)    fail($("#perfYN"), "Yes or no?");
-  if(volunteering === null)  fail($("#volYN"),  "Yes or no?");
-
-  if(performing && !picked("#actChips").length)      fail($("#actChips"), "Pick at least one.");
-
-  if(performing && picked("#actChips").includes("Other") && !$("#actNotes").value.trim())
-    fail($("#actNotes"), "You picked Other — tell us what you're planning in this box.");
-
-  if(performing === false && volunteering === false)
-    fail($("#volYN"), "Pick yes to at least one — otherwise there's nothing to sign up for.");
-
-  if(first) first.scrollIntoView({behavior:"smooth", block:"center"});
-  return !first;
-}
-
-/* ===== payload ===== */
-function collect(){
-  const v = id => ($("#"+id)?.value || "").trim();
-  return {
-    name:  v("name"),
-    roll:  v("roll").toUpperCase(),
-    phone: v("phone").replace(/\D/g,"").replace(/^91(?=\d{10}$)/,""),
-    email: v("email").toLowerCase(),
-    performing:   performing   ? "Yes" : "No",
-    acts:         performing   ? picked("#actChips").join(", ") : "",
-    teamSize:     performing   ? v("teamSize") : "",
-    duration:     performing   ? v("duration") : "",
-    actNotes:     performing   ? v("actNotes") : "",
-    volunteering: volunteering ? "Yes" : "No",
-    year: CONFIG.year,            // only used in the confirmation email,
-    eventDate: CONFIG.eventDate,  // not stored in the sheet
-    website: v("website")   // honeypot
-  };
-}
-
-/* ===== submit ===== */
-let sending = false;
-let failedPayload = null;   // answers from a submit that turned out to have failed
-let formGen = 0;            // bumped by "Sign up someone else" — see the late-failure path
-$("#signupForm").addEventListener("submit", e=>{ e.preventDefault(); send(); });
-$("#retryBtn").addEventListener("click", ()=>send());
-
-async function send(){
-  if(sending || !validate()) return;
-
-  if(CONFIG.endpoint.indexOf("PASTE_YOUR") === 0){
-    showFailure("This form isn't connected yet. Organiser: paste your Apps Script URL into CONFIG.endpoint in index.html.");
-    return;
-  }
-
-  sending = true;
-  const btn = $("#submitBtn"), label = btn.textContent;
-  btn.disabled = true; btn.textContent = "Saving…";
-  $("#formError").classList.add("hidden");
-
-  const data = collect();
-  const gen  = formGen;      // if this changes, the form was cleared for someone else
-  failedPayload = null;
-  const ctl  = new AbortController();
-  const bail = setTimeout(()=>ctl.abort(), 30000);
-
-  // Apps Script writes the row early in its run but takes seconds to answer:
-  // it locks the sheet, scans for a duplicate email and sends the notification
-  // mail before replying. So show the ticket at 2s rather than making people
-  // watch a spinner -- and if the save really did fail, say so afterwards.
-  const request = fetch(CONFIG.endpoint, {
-    method:"POST",
-    headers:{"Content-Type":"text/plain;charset=utf-8"},  // avoids a CORS preflight
-    body: JSON.stringify(data),
-    signal: ctl.signal
-  }).then(r=>r.json()).then(out=>{
-    if(out && out.closed){ const e = new Error("closed"); e.closed = true; throw e; }
-    if(!out || out.ok !== true) throw new Error("rejected");
-    return true;
-  });
-  request.finally(()=>clearTimeout(bail)).catch(()=>{});
-
-  let hitClosed = false;
-  request.catch(e=>{ if(e && e.closed) hitClosed = true; });
-
-  const outcome = await Promise.race([
-    request.then(()=>"saved", ()=>"failed"),
-    new Promise(go=>setTimeout(()=>go("pending"), 2000))
-  ]);
-
-  sending = false;
-  btn.disabled = false; btn.textContent = label;
-
-  if(outcome === "failed"){
-    if(hitClosed) showClosed(); else showFailure();
-    return;
-  }
-
-  showTicket(data);
-
-  // still in flight -- keep watching, and own up if it turns out badly
-  if(outcome === "pending") request.catch(e=>{
-    if(liveCount) liveCount--;
-    if(e && e.closed){ showClosed(); return; }
-
-    $("#ticketWrap").classList.add("hidden");
-    $("#signupForm").classList.remove("hidden");
-    failedPayload = data;
-
-    // "Sign up someone else" may have blanked the form while this was in flight --
-    // don't promise answers that are no longer on screen.
-    if(gen !== formGen){
-      showFailure(data.name + "'s sign-up didn't save after all, and the form has since been "
-                + "cleared for the next person. Tap “Copy my answers” to get those "
-                + "details back, then send them across on WhatsApp.");
-    }else{
-      showFailure("Sorry — we showed you a ticket too early. That didn't save. "
-                + "Your answers are still here: hit retry, or send them across on WhatsApp.");
-    }
-  });
-}
-
-function showFailure(msg){
-  if(msg) $("#formErrorMsg").textContent = msg;
-  const box = $("#formError");
-  box.classList.remove("hidden");
-  box.scrollIntoView({behavior:"smooth", block:"center"});
-}
-
-/* The pause switch: the organisers closed sign-ups from the admin page.
-   Every bit of "you can still sign up" copy has to change together, or the page
-   contradicts itself -- hero chip, hero button, sticky bar and footer included. */
-let closedNow = false;
-function showClosed(){
-  if(closedNow) return;
-  closedNow = true;
-
-  ["signupIntro","signupForm","formError","ticketWrap"].forEach(id=>$("#"+id).classList.add("hidden"));
-  $("#closedBox").hidden = false;
-
-  const st = $("#sticky"); if(st) st.remove();
-  const c  = $("#counter"); if(c) c.remove();
-
-  $$('[data-cfg="deadlineShort"]').forEach(el=>el.textContent = "Sign-ups closed");
-  const lead = $("#footLead"); if(lead) lead.textContent = "Sign-ups closed";
-  const cta  = $("#heroCta");
-  if(cta){ cta.textContent = "Sign-ups closed"; cta.classList.add("ghost"); }
-}
-
-$("#copyBtn").addEventListener("click", async ()=>{
-  // prefer the payload that actually failed — the form may have been cleared since
-  const d = Object.assign({}, failedPayload || collect()); delete d.website;
-  const text = Object.entries(d).filter(([,v])=>v).map(([k,v])=>`${k}: ${v}`).join("\n");
-  try{ await navigator.clipboard.writeText(text); $("#copyBtn").textContent = "Copied"; }
-  catch{ $("#copyBtn").textContent = "Couldn't copy — screenshot instead"; }
-});
-
-/* ===== the payoff ===== */
-let lastTicket = null;
-
-function ticketRoles(d){
-  const r = [];
-  if(d.acts) r.push(...d.acts.split(", ").slice(0,3));
-  if(d.volunteering === "Yes") r.push("Volunteer");
-  return r;
-}
-
-function showTicket(d){
-  lastTicket = d;
-  $("#signupForm").classList.add("hidden");
-  $("#ticketWrap").classList.remove("hidden");
-  $("#tName").textContent = d.name;
-
-  $("#tRoles").innerHTML = ticketRoles(d).map(r=>`<span>${esc(r)}</span>`).join("");
-
-  $("#sticky").classList.remove("show");
-  $("#ticketWrap").scrollIntoView({behavior:"smooth", block:"start"});
-  if(liveCount){ liveCount++; $("#countNum").textContent = liveCount; }
-}
-
-/* ===== download the ticket ===== */
-$("#pdfBtn").addEventListener("click", ()=>{
-  document.body.classList.add("print-ticket");
-  const done = ()=>document.body.classList.remove("print-ticket");
-  addEventListener("afterprint", done, {once:true});
-  print();
-  setTimeout(done, 1200);
-});
-
-$("#pngBtn").addEventListener("click", ()=>{
-  ticketPNG().catch(()=>alert("Couldn't render the pass — screenshot the ticket instead."));
-});
-
-function roundedPath(ctx,x,y,w,h,r){
-  ctx.beginPath();
-  ctx.moveTo(x+r,y);
-  ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r);
-  ctx.arcTo(x,y+h,x,y,r);     ctx.arcTo(x,y,x+w,y,r);
-  ctx.closePath();
-}
-
-async function ticketPNG(){
-  const d = lastTicket; if(!d) return;
-  try{ await document.fonts.ready; }catch(ignore){}
-
-  const W=480, PAD=32, S=3;   // design width, padding, export scale
-  const disp = (wgt,px)=>wgt+" "+px+'px "Big Shoulders","Arial Narrow",sans-serif';
-  const mono = px=>'500 '+px+'px "DM Mono",Menlo,monospace';
-
-  const meas = document.createElement("canvas").getContext("2d");
-  const wrapText = (text,font,max)=>{
-    meas.font = font;
-    const out=[]; let cur="";
-    for(const w of String(text).split(/\s+/)){
-      const t = cur ? cur+" "+w : w;
-      if(!cur || meas.measureText(t).width <= max) cur = t; else { out.push(cur); cur = w; }
-    }
-    if(cur) out.push(cur);
-    return out;
-  };
-
-  const nameLines = wrapText(d.name.toUpperCase(), disp(700,30), W-2*PAD).slice(0,2);
-
-  meas.font = mono(12);
-  const chipRows=[]; let row=[], cx=PAD;
-  ticketRoles(d).forEach(r=>{
-    const w = Math.ceil(meas.measureText(r.toUpperCase()).width) + 26;
-    if(cx + w > W-PAD && row.length){ chipRows.push(row); row=[]; cx=PAD; }
-    row.push({t:r.toUpperCase(), w}); cx += w + 8;
-  });
-  if(row.length) chipRows.push(row);
-
-  const nameY=196, lineH=34, chipH=26, chipGap=8;
-  const chipsY = nameY + (nameLines.length-1)*lineH + 22;
-  const divY   = chipsY + (chipRows.length ? chipRows.length*(chipH+chipGap) : 0) + 26;
-  const H      = divY + 96;
-
-  const cv = document.createElement("canvas");
-  cv.width = W*S; cv.height = H*S;
-  const ctx = cv.getContext("2d");
-  ctx.scale(S,S);
-
-  const g = ctx.createLinearGradient(0,0,W*.55,H);
-  g.addColorStop(0,"#2D1549"); g.addColorStop(1,"#1B0C2E");
-  roundedPath(ctx,0,0,W,H,18);
-  ctx.fillStyle=g; ctx.fill();
-  ctx.strokeStyle="rgba(247,240,230,.24)"; ctx.lineWidth=1.5; ctx.stroke();
-
-  if("letterSpacing" in ctx) ctx.letterSpacing="2px";
-  ctx.fillStyle="#FFC24B"; ctx.font=mono(12);
-  ctx.fillText("YOU'RE ON THE LIST", PAD, 58);
-  if("letterSpacing" in ctx) ctx.letterSpacing="0px";
-
-  ctx.fillStyle="#F7F0E6"; ctx.font=disp(900,54);
-  ctx.fillText(String(CONFIG.hostBatch||"").toUpperCase(), PAD, 116);
-  ctx.fillStyle="#B7A6CB"; ctx.font=disp(700,32);
-  ctx.fillText(("FRESHERS "+CONFIG.year).trim(), PAD, 154);
-
-  ctx.fillStyle="#FF2E7E"; ctx.font=disp(700,30);
-  nameLines.forEach((l,i)=>ctx.fillText(l, PAD, nameY + i*lineH));
-
-  ctx.font=mono(12);
-  chipRows.forEach((r,ri)=>{
-    let x=PAD; const y=chipsY + ri*(chipH+chipGap);
-    r.forEach(c=>{
-      roundedPath(ctx,x,y,c.w,chipH,chipH/2);
-      ctx.fillStyle="rgba(255,255,255,.08)"; ctx.fill();
-      ctx.strokeStyle="rgba(247,240,230,.24)"; ctx.lineWidth=1; ctx.stroke();
-      ctx.fillStyle="#F7F0E6"; ctx.fillText(c.t, x+13, y+17);
-      x += c.w + 8;
-    });
-  });
-
-  ctx.setLineDash([7,7]);
-  ctx.strokeStyle="rgba(247,240,230,.24)"; ctx.lineWidth=1;
-  ctx.beginPath(); ctx.moveTo(20,divY); ctx.lineTo(W-20,divY); ctx.stroke();
-  ctx.setLineDash([]);
-
-  if("letterSpacing" in ctx) ctx.letterSpacing="1px";
-  ctx.font=mono(10); ctx.fillStyle="#8F7EA6";
-  ctx.fillText("DATE", PAD, divY+34);
-  ctx.fillText("VENUE", W/2+10, divY+34);
-  ctx.font=mono(13); ctx.fillStyle="#F7F0E6";
-  ctx.fillText(String(CONFIG.eventDate).toUpperCase(), PAD, divY+56);
-  ctx.fillText(String(CONFIG.venue).toUpperCase(), W/2+10, divY+56);
-  if("letterSpacing" in ctx) ctx.letterSpacing="0px";
-
-  // punch the two side notches clean through to transparency
-  ctx.globalCompositeOperation="destination-out";
-  ctx.beginPath(); ctx.arc(0,divY,14,0,Math.PI*2); ctx.fill();
-  ctx.beginPath(); ctx.arc(W,divY,14,0,Math.PI*2); ctx.fill();
-  ctx.globalCompositeOperation="source-over";
-
-  const blob = await new Promise(res=>cv.toBlob(res,"image/png"));
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "freshers-pass-" + (d.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"") || "ticket") + ".png";
-  a.click();
-  setTimeout(()=>URL.revokeObjectURL(a.href), 4000);
-}
-
-$("#againBtn").addEventListener("click", ()=>{
-  $("#signupForm").reset();
-  $$(".field").forEach(clearError);   // reset() restores values, not error state
-  $("#formError").classList.add("hidden");
-  formGen++;                          // any in-flight submit now belongs to someone else
-  $$(".chip[aria-pressed=true]").forEach(c=>c.setAttribute("aria-pressed","false"));
-  $$(".yn").forEach(b=>b.setAttribute("aria-pressed","false"));
-  performing = volunteering = null;
-  $("#perfDetails").classList.add("hidden");
-  updateButton();
-  $("#ticketWrap").classList.add("hidden");
-  $("#signupForm").classList.remove("hidden");
-  $("#signup").scrollIntoView({behavior:"smooth", block:"start"});
-});
-
-/* =====================================================================
-   5. SCROLL REVEAL + LIVE COUNTER
-   ===================================================================== */
+/* Archive: nothing on this page collects, sends or stores anything.
+   The only script is the scroll-in animation. */
+const rise = document.querySelectorAll(".rise");
 if("IntersectionObserver" in window){
-  const io = new IntersectionObserver(es=>{
-    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
-  },{threshold:.12, rootMargin:"0px 0px -8% 0px"});
-  $$(".rise").forEach(el=>io.observe(el));
-
-  const sticky = $("#sticky");
-  let heroVisible = true, formVisible = false;
-  const gate = new IntersectionObserver(es=>{
-    es.forEach(e=>{
-      if(e.target.tagName === "HEADER") heroVisible = e.isIntersecting;
-      if(e.target.id === "signup")      formVisible = e.isIntersecting;
-    });
-    sticky.classList.toggle("show", !heroVisible && !formVisible);
-  },{threshold:.02});
-  gate.observe($("header"));
-  gate.observe($("#signup"));
-}else{
-  $$(".rise").forEach(el=>el.classList.add("in"));
-}
-
-let liveCount = 0;
-const dropCounter = ()=>{ const c = $("#counter"); if(c) c.remove(); };
-
-if(CONFIG.endpoint.indexOf("PASTE_YOUR") !== 0){
-  fetch(CONFIG.endpoint + "?stats=1").then(r=>r.json()).then(d=>{
-    if(d && d.closed){ showClosed(); return; }   // showClosed drops the counter itself
-    if(CONFIG.showCounter && d && d.ok && d.count > 0){
-      liveCount = d.count;
-      $("#countNum").textContent = d.count;
-      $("#counter").classList.add("on");
-    }else{
-      dropCounter();
-    }
-  }).catch(dropCounter);
-}else{
-  dropCounter();
-}
+  const io = new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+  }),{threshold:.12, rootMargin:"0px 0px -8% 0px"});
+  rise.forEach(el=>io.observe(el));
+}else rise.forEach(el=>el.classList.add("in"));
 </script>
 </body>
 </html>

@@ -1,3 +1,6 @@
+> **Retired.** The site is now a static archive and no longer uses any of this. These
+> steps apply to the last working version, commit `14f33db`.
+
 # Setup — about 20 minutes
 
 Three things to do: build the response sheet, connect it, publish.
